@@ -3,7 +3,10 @@ import react from '@vitejs/plugin-react';
 
 export default defineConfig({
   plugins: [react()],
+<<<<<<< HEAD
   base:process.env.VITE_BASE_PATH || "/converter_file",
+=======
+>>>>>>> 2695ebc397fc2d1a5e8fd3a4ba211553d617420a
   server: {
     port: 5173,
     proxy: {

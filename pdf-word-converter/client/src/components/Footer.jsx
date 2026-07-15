@@ -53,7 +53,10 @@ export default function Footer() {
               Contact
             </Link>
             <span>&copy; {new Date().getFullYear()} Convertly</span>
+<<<<<<< HEAD
             <span>Made By Jiban Limbu</span>
+=======
+>>>>>>> 2695ebc397fc2d1a5e8fd3a4ba211553d617420a
           </div>
         </div>
       </div>

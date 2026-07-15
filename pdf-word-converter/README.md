@@ -14,9 +14,15 @@ React + Tailwind CSS on the frontend and Node.js + Express on the backend.
 
 ## 1. Prerequisites
 
+<<<<<<< HEAD
 | Requirement                                       | Why                                              |
 | ------------------------------------------------- | ------------------------------------------------ |
 | [Node.js](https://nodejs.org/) 18+ and npm        | Runs both client and server                      |
+=======
+| Requirement | Why |
+|---|---|
+| [Node.js](https://nodejs.org/) 18+ and npm | Runs both client and server |
+>>>>>>> 2695ebc397fc2d1a5e8fd3a4ba211553d617420a
 | **LibreOffice** (`soffice` binary on your `PATH`) | Required for high-fidelity Word → PDF conversion |
 
 ### Installing LibreOffice
@@ -104,6 +110,7 @@ VITE_API_BASE_URL=https://api.yourdomain.com
 
 ## 4. Environment variables (server/.env)
 
+<<<<<<< HEAD
 | Variable           | Default                 | Description                                         |
 | ------------------ | ----------------------- | --------------------------------------------------- |
 | `PORT`             | `5000`                  | Port the Express server listens on                  |
@@ -112,6 +119,16 @@ VITE_API_BASE_URL=https://api.yourdomain.com
 | `FILE_TTL_MINUTES` | `10`                    | Minutes before uploaded/converted files are deleted |
 | `UPLOAD_DIR`       | `uploads`               | Folder for raw uploads (relative to `server/`)      |
 | `CONVERTED_DIR`    | `converted`             | Folder for converted output (relative to `server/`) |
+=======
+| Variable | Default | Description |
+|---|---|---|
+| `PORT` | `5000` | Port the Express server listens on |
+| `CLIENT_ORIGIN` | `http://localhost:5173` | Allowed CORS origin |
+| `MAX_FILE_SIZE` | `52428800` (50MB) | Max upload size in bytes |
+| `FILE_TTL_MINUTES` | `10` | Minutes before uploaded/converted files are deleted |
+| `UPLOAD_DIR` | `uploads` | Folder for raw uploads (relative to `server/`) |
+| `CONVERTED_DIR` | `converted` | Folder for converted output (relative to `server/`) |
+>>>>>>> 2695ebc397fc2d1a5e8fd3a4ba211553d617420a
 
 ---
 
@@ -120,7 +137,10 @@ VITE_API_BASE_URL=https://api.yourdomain.com
 All responses are JSON of the shape `{ success: boolean, message: string, ... }`.
 
 ### `POST /upload`
+<<<<<<< HEAD
 
+=======
+>>>>>>> 2695ebc397fc2d1a5e8fd3a4ba211553d617420a
 Uploads a single file. `multipart/form-data` with a `file` field.
 
 ```
@@ -139,7 +159,10 @@ Uploads a single file. `multipart/form-data` with a `file` field.
 ```
 
 ### `POST /convert/pdf-to-word`
+<<<<<<< HEAD
 
+=======
+>>>>>>> 2695ebc397fc2d1a5e8fd3a4ba211553d617420a
 Body: `{ "storedName": "<from upload response>" }`
 
 ```
@@ -152,7 +175,10 @@ Body: `{ "storedName": "<from upload response>" }`
 ```
 
 ### `POST /convert/word-to-pdf`
+<<<<<<< HEAD
 
+=======
+>>>>>>> 2695ebc397fc2d1a5e8fd3a4ba211553d617420a
 Body: `{ "storedName": "<from upload response>" }`
 
 ```
@@ -165,7 +191,10 @@ Body: `{ "storedName": "<from upload response>" }`
 ```
 
 ### `GET /download/:filename`
+<<<<<<< HEAD
 
+=======
+>>>>>>> 2695ebc397fc2d1a5e8fd3a4ba211553d617420a
 Streams the converted file as an attachment.
 
 ---
